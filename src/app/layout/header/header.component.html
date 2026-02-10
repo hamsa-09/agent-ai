@@ -1,0 +1,12 @@
+<header class="glass-panel">
+  <div class="container header-content">
+    <div class="logo">
+      <span class="logo-icon">H</span>
+      <span class="logo-text">HouseMate</span>
+    </div>
+    <nav>
+      <a routerLink="/auth/login" [queryParams]="{role: 'customer'}" class="nav-link">Customer Login</a>
+      <a routerLink="/auth/register" [queryParams]="{role: 'expert'}" class="nav-link highlight">Expert Login</a>
+    </nav>
+  </div>
+</header>

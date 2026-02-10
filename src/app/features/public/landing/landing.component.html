@@ -1,0 +1,92 @@
+<div class="landing-page">
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container hero-container">
+      <div class="hero-text-content animate-fade-in">
+        <span class="badge">ON DEMAND</span>
+        <h1 class="hero-headline">TRUSTED HOME SERVICES</h1>
+        <p class="hero-subtext">
+          Connect with verified, trained home-service experts for ASAP or scheduled services. Fast, transparent, and reliable.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-lg shine-effect" routerLink="/auth/login">
+            BOOK SERVICE <span class="arrow">→</span>
+          </button>
+          <button class="btn btn-outline btn-lg" routerLink="/auth/register" [queryParams]="{role:'expert'}">
+            BECOME AN EXPERT
+          </button>
+        </div>
+
+        <div class="scroll-indicator" (click)="scrollToFeatures()">
+          <span>↓ Scroll</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+         <!-- Animated Image Carousel - 3 images cycling smoothly -->
+         <div class="image-carousel">
+           <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&h=600&fit=crop"
+                alt="Service 1"
+                class="carousel-image active">
+           <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=600&h=600&fit=crop"
+                alt="Service 2"
+                class="carousel-image">
+           <img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=600&h=600&fit=crop"
+                alt="Service 3"
+                class="carousel-image">
+         </div>
+
+         <div class="service-card-floating">
+           <div class="icon-cleaning">🧹</div>
+           <span>Cleaning</span>
+         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Section -->
+  <section class="features-section">
+    <div class="container">
+      <h2 class="section-title">Why choose HouseMate</h2>
+
+      <div class="features-grid">
+        <div class="feature-card glass-panel">
+          <div class="feature-icon icon-shield">🛡️</div>
+          <h3>Verified Experts</h3>
+          <p>All experts undergo KYC verification and background checks</p>
+        </div>
+
+        <div class="feature-card glass-panel">
+          <div class="feature-icon icon-bolt">⚡</div>
+          <h3>Fast Service</h3>
+          <p>ASAP bookings or schedule up to 4 days in advance</p>
+        </div>
+
+        <div class="feature-card glass-panel">
+          <div class="feature-icon icon-star">🏆</div>
+          <h3>Quality Assurance</h3>
+          <p>OTP-verified service start and customer ratings</p>
+        </div>
+
+        <div class="feature-card glass-panel">
+          <div class="feature-icon icon-headset">🎧</div>
+          <h3>Expert Support</h3>
+          <p>OTP-verified service start and dedicated support</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer CTA -->
+  <section class="cta-section">
+    <div class="container text-center">
+      <h2>Ready to Get Started?</h2>
+      <p>Join thousands of satisfied customers and expert providers</p>
+      <div class="cta-group">
+        <button class="btn btn-primary" routerLink="/auth/login">BOOK SERVICE →</button>
+        <button class="btn btn-glass" routerLink="/auth/register" [queryParams]="{role:'expert'}">BECOME AN EXPERT</button>
+      </div>
+    </div>
+  </section>
+</div>

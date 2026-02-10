@@ -1,0 +1,149 @@
+{
+  "users": [
+    {
+      "id": "7e8b6a2d-0c30-4c6d-a8df-9b8efb9a9b41",
+      "phone": "+919876543210",
+      "email": "customer@example.com",
+      "fullName": "Asha Kumar",
+      "password": "password123",
+      "role": "ROLE_CUSTOMER",
+      "blocked": false,
+      "createdAt": "2026-01-15T10:00:00Z"
+    },
+    {
+      "id": "8f9c7b3e-1d41-5d7e-b9eg-0c9fgc0c0c52",
+      "phone": "+919876543211",
+      "email": "expert@example.com",
+      "fullName": "Ravi Sharma",
+      "password": "password123",
+      "role": "ROLE_EXPERT",
+      "blocked": false,
+      "createdAt": "2026-01-10T10:00:00Z"
+    },
+    {
+        "id": "8f9c7b3e-1d41-5d7e-b9eg-0c9fgc0c0d12",
+        "phone": "+919876543222",
+        "email": "expert2@example.com",
+        "fullName": "Priya Singh",
+        "password": "password123",
+        "role": "ROLE_EXPERT",
+        "blocked": false,
+        "createdAt": "2026-01-12T11:00:00Z"
+    }
+  ],
+  "customerProfiles": [
+    {
+      "id": "cp-1",
+      "userId": "7e8b6a2d-0c30-4c6d-a8df-9b8efb9a9b41",
+      "preferredZoneIds": ["a3c62d2c-1d4b-4a26-9d0c-b6c1a7a7a111"]
+    }
+  ],
+  "expertProfiles": [
+    {
+      "id": "ep-1",
+      "userId": "8f9c7b3e-1d41-5d7e-b9eg-0c9fgc0c0c52",
+      "serviceId": "s-1",
+      "experienceYears": 5,
+      "pricePerHour": 299,
+      "rating": 4.7,
+      "reviewCount": 120,
+      "status": "online",
+      "isVerified": true,
+      "documents": ["doc1.jpg"],
+      "skills": ["Deep Cleaning", "Sanitization"],
+      "languages": ["English", "Hindi"],
+      "location": {
+        "lat": 12.9716,
+        "lng": 77.5946,
+        "city": "Bangalore"
+      }
+    },
+    {
+        "id": "ep-2",
+        "userId": "8f9c7b3e-1d41-5d7e-b9eg-0c9fgc0c0d12",
+        "serviceId": "s-2",
+        "experienceYears": 3,
+        "pricePerHour": 400,
+        "rating": 4.5,
+        "reviewCount": 45,
+        "status": "online",
+        "isVerified": true,
+        "documents": ["doc2.jpg"],
+        "skills": ["North Indian", "South Indian"],
+        "languages": ["English", "Kannada"],
+        "location": {
+          "lat": 12.9698,
+          "lng": 77.6025,
+          "city": "Bangalore"
+        }
+      }
+  ],
+  "addresses": [
+    {
+      "id": "addr-1",
+      "customerId": "7e8b6a2d-0c30-4c6d-a8df-9b8efb9a9b41",
+      "label": "Home",
+      "line1": "123 MG Road",
+      "line2": "Near Central Mall",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "postalCode": "560001",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "isDefault": true
+    },
+    {
+      "id": "addr-2",
+      "customerId": "7e8b6a2d-0c30-4c6d-a8df-9b8efb9a9b41",
+      "label": "Office",
+      "line1": "45 Brigade Road",
+      "line2": "Tech Park",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "postalCode": "560025",
+      "lat": 12.9698,
+      "lng": 77.6025,
+      "isDefault": false
+    }
+  ],
+  "services": [
+    {
+      "id": "s-1",
+      "name": "Cleaning",
+      "description": "Professional home cleaning services",
+      "basePrice": 299,
+      "icon": "cleaning_services"
+    },
+    {
+      "id": "s-2",
+      "name": "Cooking",
+      "description": "Daily home cooked meals by expert chefs",
+      "basePrice": 400,
+      "icon": "restaurant"
+    },
+    {
+      "id": "s-3",
+      "name": "Gardening",
+      "description": "Maintenance and landscaping for your garden",
+      "basePrice": 350,
+      "icon": "yard"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "b-1",
+      "customerId": "7e8b6a2d-0c30-4c6d-a8df-9b8efb9a9b41",
+      "expertId": "8f9c7b3e-1d41-5d7e-b9eg-0c9fgc0c0c52",
+      "serviceId": "s-1",
+      "status": "CONFIRMED",
+      "scheduledDate": "2026-02-15",
+      "scheduledTime": "10:00",
+      "durationHours": 2,
+      "totalAmount": 598,
+      "addressId": "addr-1",
+      "paymentStatus": "PAID",
+      "createdAt": "2026-02-09T10:00:00Z"
+    }
+  ],
+  "reviews": []
+}
