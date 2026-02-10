@@ -2,7 +2,6 @@
   display: block;
   position: relative;
   z-index: 1000;
-  padding: 1rem 0;
 }
 
 .glass-panel {
@@ -17,6 +16,7 @@
   justify-content: space-between;
   align-items: center;
   height: 60px;
+  padding: 1rem 0;
 }
 
 .logo {
